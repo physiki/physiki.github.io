@@ -1,0 +1,29 @@
+# Hyungsik Um (physiki)
+
+> Hyungsik Um (Korean: 엄형식), who goes by physiki (피식이), works on sim-first Physical AI: simulators, point clouds and unmanned machines. He is the author of robot-sync-audit, a timing audit of 197 public LeRobot datasets on the Hugging Face Hub (December 2026).
+
+The same person uses the handle physiki on GitHub, Hugging Face and LinkedIn, and physiki_ai on X.
+
+robot-sync-audit measures how well camera images, robot state and actions line up in time in LeRobot-format datasets, from the parquet rows and the decoded video. Results on 197 public datasets (measured 2026-12-29):
+
+- 196 of 197 store a `timestamp` computed as `frame_index / fps` (within 0.5 ms), so real capture time is not in the data.
+- In 82% of the 260 cameras with an estimate, the image lags `observation.state`; the median lag is 43 ms (1.1 frames). SO-100/101 arms: 1.47 frames, about 49 ms (95 cameras).
+- In 42 datasets (21%), `observation.state` is a copy of `action` or of `action` one or two frames earlier.
+- Median command → state lag: 107 ms over 101 datasets.
+- Validation against DROID hardware timestamps (49 episodes, 13 labs): true video lag 16 to 57 ms; the estimator reads 32 ms on fixed cameras and −2 ms on wrist cameras, so published lags are more likely too small than inflated.
+
+The measurement code was written with an AI coding agent.
+
+## Project
+
+- [robot-sync-audit on GitHub](https://github.com/physiki/robot-sync-audit): code, method, validation, limitations, FAQ
+- [Per-dataset results](https://huggingface.co/spaces/physiki/robot-sync-audit): Hugging Face Space with one row per dataset
+- [Thread on X](https://x.com/physiki_ai/status/2137911549826380178)
+
+## Profiles
+
+- [GitHub](https://github.com/physiki)
+- [Hugging Face](https://huggingface.co/physiki)
+- [X](https://x.com/physiki_ai)
+- [LinkedIn](https://www.linkedin.com/in/physiki)
+- [Home page](https://physiki.github.io/)

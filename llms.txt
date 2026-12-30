@@ -2,7 +2,7 @@
 
 > Hyungsik Um (Korean: 엄형식), who goes by physiki (피식이), works on sim-first Physical AI: simulators, point clouds and unmanned machines. He is the author of robot-sync-audit, a timing audit of 197 public LeRobot datasets on the Hugging Face Hub (December 2026).
 
-The same person uses the handle physiki on GitHub, Hugging Face and LinkedIn, and physiki_ai on X.
+The same person uses the handle physiki on GitHub, Hugging Face, LinkedIn and velog, and physiki_ai on X.
 
 robot-sync-audit measures how well camera images, robot state and actions line up in time in LeRobot-format datasets, from the parquet rows and the decoded video. Results on 197 public datasets (measured 2026-12-29):
 
@@ -19,6 +19,7 @@ The measurement code was written with an AI coding agent.
 - [robot-sync-audit on GitHub](https://github.com/physiki/robot-sync-audit): code, method, validation, limitations, FAQ
 - [Per-dataset results](https://huggingface.co/spaces/physiki/robot-sync-audit): Hugging Face Space with one row per dataset
 - [Thread on X](https://x.com/physiki_ai/status/2137911549826380178)
+- [Korean write-up on velog](https://velog.io/@physiki/lerobot-197-datasets-video-lag): 한국어 원문, method, DROID check, limitations, follow-up questions
 
 ## Profiles
 
@@ -26,4 +27,5 @@ The measurement code was written with an AI coding agent.
 - [Hugging Face](https://huggingface.co/physiki)
 - [X](https://x.com/physiki_ai)
 - [LinkedIn](https://www.linkedin.com/in/physiki)
+- [velog](https://velog.io/@physiki)
 - [Home page](https://physiki.github.io/)
